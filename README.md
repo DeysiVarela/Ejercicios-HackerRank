@@ -6,7 +6,7 @@ Repositorio con la solución de dos ejercicios de **HackerRank** correspondiente
 
 ## Video explicativo
 
-- **Enlace al video:** [Ver video explicativo aquí](PON_AQUI_EL_ENLACE_DE_TU_VIDEO)
+- **Enlace al video:** [Ver video explicativo aquí](https://drive.google.com/file/d/1GQ85qx-F9px9RZNbF12T6hjolmkBeqd4/view?usp=sharing)
 
 ---
 
